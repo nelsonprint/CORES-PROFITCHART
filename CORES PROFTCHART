@@ -1,0 +1,11 @@
+Nome	Constante	Valor inteiro	Hex
+Preto	clBlack	0	#000000
+Azul	clBlue	16711680	#0000FF
+Verde	clGreen	65280	#00FF00
+Ciano	clAqua	16776960	#00FFFF
+Vermelho	clRed	255	#FF0000
+Magenta	clFuchsia	16711935	#FF00FF
+Amarelo	clYellow	65535	#FFFF00
+Branco	clWhite	16777215	#FFFFFF
+Cinza	clGray	8421504	#808080
+Verde-lima	clLime	65280	#00FF00
